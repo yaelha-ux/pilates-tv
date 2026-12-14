@@ -28,6 +28,14 @@ a { text-decoration: none; }
 .dur { display: block; color: #f5d53b; padding: 0 14px 4px; direction: ltr; text-align: right; }
 .info { display: block; color: #c9c9d9; font-size: 18px; padding: 0 14px 16px; height: 44px; overflow: hidden; }
 
+.filters { text-align: center; padding: 30px 0 0; }
+.filters .label { display: inline-block; font-size: 24px; font-weight: bold; color: #05061a; margin-left: 14px; }
+.filters a { display: inline-block; font-size: 22px; color: #5e3ad4; background: #f0ecff; border: 4px solid #f0ecff; padding: 12px 22px; margin: 6px 4px; }
+.filters a.on { background: #5e3ad4; border-color: #5e3ad4; color: #ffffff; }
+.filters a:hover, .filters a:focus { border-color: #f5d53b; outline: none; }
+.hidden { display: none !important; }
+.empty { text-align: center; font-size: 26px; color: #888; padding: 40px 0; }
+
 .footer { text-align: center; color: #888; font-size: 18px; padding: 30px 0; }
 .footer a { color: #5e3ad4; font-size: 22px; padding: 10px 20px; }
 .footer a:focus { background: #f5d53b; color: #05061a; }
@@ -38,166 +46,208 @@ a { text-decoration: none; }
   <a href="#pilates">אימוני פילאטיס</a><a href="#zumba">זומבה</a><a href="#chloe">Chloe Ting</a><a href="https://www.wixfitisrael.com/vod">Wix VOD</a>
 </div>
 <div class="wrap">
-<h2 id="pilates" class="section-title">פילאטיס ומתיחות</h2>
+<div class="filters" id="filters">
+  <span class="label">משך אימון:</span><a href="#" class="on" onclick="return filterTime(0, this);">הכל</a><a href="#" onclick="return filterTime(45, this);">עד 45 דק'</a><a href="#" onclick="return filterTime(50, this);">עד 50 דק'</a><a href="#" onclick="return filterTime(55, this);">עד 55 דק'</a><a href="#" onclick="return filterTime(60, this);">עד שעה</a><a href="#" onclick="return filterTime(-60, this);">יותר משעה</a>
+</div>
+<div class="empty hidden" id="empty">אין אימונים באורך הזה</div>
+<div class="section" id="pilates">
+<h2 class="section-title">פילאטיס ומתיחות</h2>
 <div class="grid">
-  <a class="card" href="https://www.youtube.com/embed/A6FT89j6oUs?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="4653" href="https://www.youtube.com/embed/A6FT89j6oUs?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/A6FT89j6oUs/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס 6</span>
     <span class="dur">01:17:33</span>
     <span class="info">סמרטוט רצפה, כרית, גומייה</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/WDnIVU62coM?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="4196" href="https://www.youtube.com/embed/WDnIVU62coM?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/WDnIVU62coM/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס 4</span>
     <span class="dur">01:09:56</span>
     <span class="info">משקולת, כרית</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/SUUMPUk0IpU?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="4301" href="https://www.youtube.com/embed/SUUMPUk0IpU?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/SUUMPUk0IpU/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס 5</span>
     <span class="dur">01:11:41</span>
     <span class="info">כדור, משקולות, כריות</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/Z87Eeaq_tzg?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="3599" href="https://www.youtube.com/embed/Z87Eeaq_tzg?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/Z87Eeaq_tzg/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס 3</span>
     <span class="dur">00:59:59</span>
     <span class="info">כדור, משקולת, כסא, כרית</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/CNLXB2JzEN0?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="3540" href="https://www.youtube.com/embed/CNLXB2JzEN0?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/CNLXB2JzEN0/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">אימון זום 2</span>
     <span class="dur">00:59:00</span>
     <span class="info">כדור, משקולות</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/A89ZbHMAC8g?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="3300" href="https://www.youtube.com/embed/A89ZbHMAC8g?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/A89ZbHMAC8g/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">אימון זום 3</span>
     <span class="dur">00:55:00</span>
     <span class="info">כדור, משקולות</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/oNpoXrsQols?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="3195" href="https://www.youtube.com/embed/oNpoXrsQols?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/oNpoXrsQols/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס 25.3</span>
     <span class="dur">00:53:15</span>
     <span class="info">משקולות, כדור</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/nseMke7r9cs?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="3185" href="https://www.youtube.com/embed/nseMke7r9cs?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/nseMke7r9cs/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס 2</span>
     <span class="dur">00:53:05</span>
     <span class="info">כדור, משקולת</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/r_h15GS_Kp8?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="3175" href="https://www.youtube.com/embed/r_h15GS_Kp8?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/r_h15GS_Kp8/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס 25.4.21</span>
     <span class="dur">00:52:55</span>
     <span class="info">כדור, משקולות</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/buXFWobS3wg?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="3043" href="https://www.youtube.com/embed/buXFWobS3wg?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/buXFWobS3wg/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס 21.3</span>
     <span class="dur">00:50:43</span>
     <span class="info">גומיה, כדור</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/-5Uix3_KDzY?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="2940" href="https://www.youtube.com/embed/-5Uix3_KDzY?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/-5Uix3_KDzY/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">אימון זום 1</span>
     <span class="dur">00:49:00</span>
     <span class="info">כדור, משקולת</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/cEOeegdY9k8?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="2880" href="https://www.youtube.com/embed/cEOeegdY9k8?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/cEOeegdY9k8/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">כסא 21.3.21</span>
     <span class="dur">00:48:00</span>
     <span class="info">כסא, כדור, משקולות, מזרן</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/7e6Wd3lYsu4?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="2750" href="https://www.youtube.com/embed/7e6Wd3lYsu4?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/7e6Wd3lYsu4/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">זום 31 מיום 12/1/2021</span>
     <span class="dur">00:45:50</span>
     <span class="info">גומייה רגילה, משקולות, כדור</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/qRW6BHQjMnM?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="2466" href="https://www.youtube.com/embed/qRW6BHQjMnM?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/qRW6BHQjMnM/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס קצר וקולע 7</span>
     <span class="dur">00:41:06</span>
     <span class="info">משקולות, כריות</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/YJCUmbtl0lo?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="2237" href="https://www.youtube.com/embed/YJCUmbtl0lo?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/YJCUmbtl0lo/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">קצר יום 2</span>
     <span class="dur">00:37:17</span>
     <span class="info">משקולות</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/othnUM8cnvU?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="2007" href="https://www.youtube.com/embed/othnUM8cnvU?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/othnUM8cnvU/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">קצר יום 3</span>
     <span class="dur">00:33:27</span>
     <span class="info">ללא ציוד</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/Yuy_H37KN4w?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="1964" href="https://www.youtube.com/embed/Yuy_H37KN4w?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/Yuy_H37KN4w/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">מתיחות וגמישות 8</span>
     <span class="dur">00:32:44</span>
     <span class="info">ללא ציוד</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/vkU7YuV0jkY?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="1511" href="https://www.youtube.com/embed/vkU7YuV0jkY?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/vkU7YuV0jkY/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">קצר יום 1</span>
     <span class="dur">00:25:11</span>
     <span class="info">משקולות</span>
   </a>
 </div>
-<h2 id="zumba" class="section-title">אימוני זומבה</h2>
+</div>
+<div class="section" id="zumba">
+<h2 class="section-title">אימוני זומבה</h2>
 <div class="grid">
-  <a class="card" href="https://www.youtube.com/embed/XL6IPMDCSyk?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="2797" href="https://www.youtube.com/embed/XL6IPMDCSyk?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/XL6IPMDCSyk/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">זומבה 1</span>
     <span class="dur">00:46:37</span>
     <span class="info">31/3/20</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/z5UYKIz8e50?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="2734" href="https://www.youtube.com/embed/z5UYKIz8e50?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/z5UYKIz8e50/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">זומבה 2</span>
     <span class="dur">00:45:34</span>
     <span class="info">19/4/20</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/ewflWDMDf1s?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="2614" href="https://www.youtube.com/embed/ewflWDMDf1s?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/ewflWDMDf1s/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">זומבה 3</span>
     <span class="dur">00:43:34</span>
     <span class="info">8/4/20</span>
   </a>
 </div>
-<h2 id="chloe" class="section-title">Chloe Ting</h2>
+</div>
+<div class="section" id="chloe">
+<h2 class="section-title">Chloe Ting</h2>
 <div class="grid">
-  <a class="card" href="https://www.youtube.com/embed/Th97oQ4eF9U?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="600" href="https://www.youtube.com/embed/Th97oQ4eF9U?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/Th97oQ4eF9U/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">בטן תחתונה 1</span>
     <span class="dur">00:10:00</span>
     <span class="info">מזרן</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/JEEG0hBNk3E?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="660" href="https://www.youtube.com/embed/JEEG0hBNk3E?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/JEEG0hBNk3E/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">בטן תחתונה 2</span>
     <span class="dur">00:11:00</span>
     <span class="info">מזרן</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/rPPu5RqB_TU?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="600" href="https://www.youtube.com/embed/rPPu5RqB_TU?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/rPPu5RqB_TU/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">בטן שטוחה</span>
     <span class="dur">00:10:00</span>
     <span class="info">מזרן</span>
   </a>
-  <a class="card" href="https://www.youtube.com/embed/p-byEw_tKa8?autoplay=1&amp;rel=0">
+  <a class="card" data-secs="660" href="https://www.youtube.com/embed/p-byEw_tKa8?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/p-byEw_tKa8/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">אימון ירכיים</span>
     <span class="dur">00:11:00</span>
     <span class="info">מזרן</span>
   </a>
 </div>
+</div>
 <div class="footer"><a href="#top" onclick="window.scrollTo(0,0);return false;">&#8593; חזרה למעלה</a></div>
 </div>
+<script type="text/javascript">
+// Plain ES3 so old TV browsers can run it.
+// limit 0 = all; positive = up to that many minutes; negative = more than that many minutes.
+function hasClass(el, c) { return (' ' + el.className + ' ').indexOf(' ' + c + ' ') > -1; }
+function addClass(el, c) { if (!hasClass(el, c)) { el.className = el.className ? el.className + ' ' + c : c; } }
+function removeClass(el, c) {
+  var s = (' ' + el.className + ' ').replace(' ' + c + ' ', ' ');
+  el.className = s.replace(/^\s+|\s+$/g, '');
+}
+function filterTime(limit, btn) {
+  var i, j, divs = document.getElementsByTagName('div'), total = 0;
+  for (i = 0; i < divs.length; i++) {
+    if (!hasClass(divs[i], 'section')) { continue; }
+    var cards = divs[i].getElementsByTagName('a'), shown = 0;
+    for (j = 0; j < cards.length; j++) {
+      var secs = parseInt(cards[j].getAttribute('data-secs'), 10), ok;
+      if (limit === 0) { ok = true; }
+      else if (limit > 0) { ok = secs <= limit * 60; }
+      else { ok = secs > -limit * 60; }
+      if (ok) { removeClass(cards[j], 'hidden'); shown++; } else { addClass(cards[j], 'hidden'); }
+    }
+    if (shown) { removeClass(divs[i], 'hidden'); } else { addClass(divs[i], 'hidden'); }
+    total += shown;
+  }
+  var empty = document.getElementById('empty');
+  if (total) { addClass(empty, 'hidden'); } else { removeClass(empty, 'hidden'); }
+  var btns = document.getElementById('filters').getElementsByTagName('a');
+  for (i = 0; i < btns.length; i++) { removeClass(btns[i], 'on'); }
+  addClass(btn, 'on');
+  return false;
+}
+</script>
 </body>
 </html>
