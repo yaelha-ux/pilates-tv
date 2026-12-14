@@ -51,35 +51,35 @@ a { text-decoration: none; }
   <span class="label">משך אימון:</span><a href="#" class="on" onclick="return setTime(0, this);">הכל</a><a href="#" onclick="return setTime(45, this);">עד 45 דק'</a><a href="#" onclick="return setTime(50, this);">עד 50 דק'</a><a href="#" onclick="return setTime(55, this);">עד 55 דק'</a><a href="#" onclick="return setTime(60, this);">עד שעה</a><a href="#" onclick="return setTime(-60, this);">יותר משעה</a>
 </div>
 <div class="filters filters-2" id="filters-eq">
-  <span class="label">אביזרים:</span><a href="#" class="on" onclick="return setEq('', this);">הכל</a><a href="#" onclick="return setEq('none', this);">ללא ציוד</a><a href="#" onclick="return setEq('weights', this);">משקולות</a><a href="#" onclick="return setEq('ball', this);">כדור</a><a href="#" onclick="return setEq('cushion', this);">כרית</a><a href="#" onclick="return setEq('band', this);">גומייה</a><a href="#" onclick="return setEq('chair', this);">כסא</a><a href="#" onclick="return setEq('mat', this);">מזרן</a><a href="#" onclick="return setEq('towel', this);">סמרטוט רצפה</a>
+  <span class="label">אביזרים:</span><a href="#" class="on" onclick="return setEq('', this);">הכל</a><a href="#" onclick="return setEq('none', this);">ללא ציוד</a><a href="#" onclick="return setEq('weights', this);">משקולות</a><a href="#" onclick="return setEq('ball', this);">כדור</a><a href="#" onclick="return setEq('band', this);">גומייה</a><a href="#" onclick="return setEq('chair', this);">כסא</a><a href="#" onclick="return setEq('glide', this);">גליידינג</a>
 </div>
 <div class="empty hidden" id="empty">אין אימונים שמתאימים לבחירה</div>
 <div class="section" id="pilates">
 <h2 class="section-title">פילאטיס ומתיחות</h2>
 <div class="grid">
-  <a class="card" data-eq="band,cushion,towel" data-secs="4653" href="https://www.youtube.com/embed/A6FT89j6oUs?autoplay=1&amp;rel=0">
+  <a class="card" data-eq="ball,band,glide" data-secs="4653" href="https://www.youtube.com/embed/A6FT89j6oUs?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/A6FT89j6oUs/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס 6</span>
     <span class="dur">01:17:33</span>
-    <span class="info">סמרטוט רצפה, כרית, גומייה</span>
+    <span class="info">גליידינג, כדור, גומייה</span>
   </a>
-  <a class="card" data-eq="cushion,weights" data-secs="4196" href="https://www.youtube.com/embed/WDnIVU62coM?autoplay=1&amp;rel=0">
+  <a class="card" data-eq="ball,weights" data-secs="4196" href="https://www.youtube.com/embed/WDnIVU62coM?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/WDnIVU62coM/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס 4</span>
     <span class="dur">01:09:56</span>
-    <span class="info">משקולת, כרית</span>
+    <span class="info">משקולת, כדור</span>
   </a>
-  <a class="card" data-eq="ball,cushion,weights" data-secs="4301" href="https://www.youtube.com/embed/SUUMPUk0IpU?autoplay=1&amp;rel=0">
+  <a class="card" data-eq="ball,weights" data-secs="4301" href="https://www.youtube.com/embed/SUUMPUk0IpU?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/SUUMPUk0IpU/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס 5</span>
     <span class="dur">01:11:41</span>
-    <span class="info">כדור, משקולות, כריות</span>
+    <span class="info">כדור, משקולות</span>
   </a>
-  <a class="card" data-eq="ball,chair,cushion,weights" data-secs="3599" href="https://www.youtube.com/embed/Z87Eeaq_tzg?autoplay=1&amp;rel=0">
+  <a class="card" data-eq="ball,chair,weights" data-secs="3599" href="https://www.youtube.com/embed/Z87Eeaq_tzg?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/Z87Eeaq_tzg/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס 3</span>
     <span class="dur">00:59:59</span>
-    <span class="info">כדור, משקולת, כסא, כרית</span>
+    <span class="info">כדור, משקולת, כסא</span>
   </a>
   <a class="card" data-eq="ball,weights" data-secs="3540" href="https://www.youtube.com/embed/CNLXB2JzEN0?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/CNLXB2JzEN0/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
@@ -123,11 +123,11 @@ a { text-decoration: none; }
     <span class="dur">00:49:00</span>
     <span class="info">כדור, משקולת</span>
   </a>
-  <a class="card" data-eq="ball,chair,mat,weights" data-secs="2880" href="https://www.youtube.com/embed/cEOeegdY9k8?autoplay=1&amp;rel=0">
+  <a class="card" data-eq="ball,chair,weights" data-secs="2880" href="https://www.youtube.com/embed/cEOeegdY9k8?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/cEOeegdY9k8/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">כסא 21.3.21</span>
     <span class="dur">00:48:00</span>
-    <span class="info">כסא, כדור, משקולות, מזרן</span>
+    <span class="info">כסא, כדור, משקולות</span>
   </a>
   <a class="card" data-eq="ball,band,weights" data-secs="2750" href="https://www.youtube.com/embed/7e6Wd3lYsu4?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/7e6Wd3lYsu4/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
@@ -135,11 +135,11 @@ a { text-decoration: none; }
     <span class="dur">00:45:50</span>
     <span class="info">גומייה רגילה, משקולות, כדור</span>
   </a>
-  <a class="card" data-eq="cushion,weights" data-secs="2466" href="https://www.youtube.com/embed/qRW6BHQjMnM?autoplay=1&amp;rel=0">
+  <a class="card" data-eq="ball,weights" data-secs="2466" href="https://www.youtube.com/embed/qRW6BHQjMnM?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/qRW6BHQjMnM/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">פילאטיס קצר וקולע 7</span>
     <span class="dur">00:41:06</span>
-    <span class="info">משקולות, כריות</span>
+    <span class="info">משקולות, כדור</span>
   </a>
   <a class="card" data-eq="weights" data-secs="2237" href="https://www.youtube.com/embed/YJCUmbtl0lo?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/YJCUmbtl0lo/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
@@ -193,29 +193,29 @@ a { text-decoration: none; }
 <div class="section" id="chloe">
 <h2 class="section-title">Chloe Ting</h2>
 <div class="grid">
-  <a class="card" data-eq="mat" data-secs="600" href="https://www.youtube.com/embed/Th97oQ4eF9U?autoplay=1&amp;rel=0">
+  <a class="card" data-eq="none" data-secs="600" href="https://www.youtube.com/embed/Th97oQ4eF9U?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/Th97oQ4eF9U/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">בטן תחתונה 1</span>
     <span class="dur">00:10:00</span>
-    <span class="info">מזרן</span>
+    <span class="info">ללא ציוד</span>
   </a>
-  <a class="card" data-eq="mat" data-secs="660" href="https://www.youtube.com/embed/JEEG0hBNk3E?autoplay=1&amp;rel=0">
+  <a class="card" data-eq="none" data-secs="660" href="https://www.youtube.com/embed/JEEG0hBNk3E?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/JEEG0hBNk3E/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">בטן תחתונה 2</span>
     <span class="dur">00:11:00</span>
-    <span class="info">מזרן</span>
+    <span class="info">ללא ציוד</span>
   </a>
-  <a class="card" data-eq="mat" data-secs="600" href="https://www.youtube.com/embed/rPPu5RqB_TU?autoplay=1&amp;rel=0">
+  <a class="card" data-eq="none" data-secs="600" href="https://www.youtube.com/embed/rPPu5RqB_TU?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/rPPu5RqB_TU/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">בטן שטוחה</span>
     <span class="dur">00:10:00</span>
-    <span class="info">מזרן</span>
+    <span class="info">ללא ציוד</span>
   </a>
-  <a class="card" data-eq="mat" data-secs="660" href="https://www.youtube.com/embed/p-byEw_tKa8?autoplay=1&amp;rel=0">
+  <a class="card" data-eq="none" data-secs="660" href="https://www.youtube.com/embed/p-byEw_tKa8?autoplay=1&amp;rel=0">
     <span class="thumb"><img src="https://img.youtube.com/vi/p-byEw_tKa8/mqdefault.jpg" width="320" height="180" alt=""><span class="play">&#9654;</span></span>
     <span class="name">אימון ירכיים</span>
     <span class="dur">00:11:00</span>
-    <span class="info">מזרן</span>
+    <span class="info">ללא ציוד</span>
   </a>
 </div>
 </div>
